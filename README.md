@@ -12,7 +12,7 @@ Requisitos de desarrollo
         ▪ Tengan un precio base mayor a un umbral establecido.<br>
 Mantener el precio base si no se cumplen las condiciones.<br>
     Salida:<br>
-      Mostrar el nombre del producto, su precio base y el precio finalluego de aplicar la promoción (si corresponde).<br>
+      Mostrar el nombre del producto, su precio base y el precio final luego de aplicar la promoción (si corresponde).<br>
 
 <b>FUNDAMENTOS DE PROGRAMACIÓN - #213022</b><br>
     Curso: #93<br>
