@@ -13,3 +13,9 @@ Requisitos de desarrollo
 Mantener el precio base si no se cumplen las condiciones.<br>
     Salida:<br>
       Mostrar el nombre del producto, su precio base y el precio finalluego de aplicar la promoción (si corresponde).<br>
+
+<b>FUNDAMENTOS DE PROGRAMACIÓN - #213022</b><br>
+    Curso: #93<br>
+    Fase 5 - Evaluación Final POA<br>
+    Estudiante: Madelgy del Carmen Martinez Hernandez<br>
+    Tutor: EDER LEANDRO COSME<br>
